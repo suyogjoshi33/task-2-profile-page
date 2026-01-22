@@ -1,0 +1,48 @@
+/* Global styles */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    margin: 0;
+    padding: 0;
+}
+
+/* Profile card */
+.profile-card {
+    background-color: white;
+    width: 400px;
+
+    /* Box Model */
+    margin: 40px auto;      /* outside space */
+    padding: 20px;          /* inside space */
+    border: 2px solid #333; /* border */
+
+    border-radius: 8px;
+}
+
+/* Headings */
+h1 {
+    margin-bottom: 10px;
+}
+
+h2 {
+    margin-top: 20px;
+}
+
+/* Paragraph */
+p {
+    margin: 10px 0;
+}
+
+/* Role text */
+.role {
+    color: gray;
+}
+
+/* List */
+ul {
+    padding-left: 20px;
+}
+
+li {
+    margin-bottom: 5px;
+}
